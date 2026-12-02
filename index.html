@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+  <title>About Me</title>
+  <style type="text/css">
+    body { font-family: Arial, sans-serif; margin: 0; padding: 30px; background: #f4f6fb; color: #222; transition: background 0.3s, color 0.3s; }
+    .card { max-width: 600px; margin: auto; background: #ffffff; padding: 25px; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+    h1 { color: #2a5bd7; }
+    img { width: 120px; height: 120px; border-radius: 50%; display: block; }
+    a { color: #2a5bd7; }
+    button { padding: 8px 16px; border: none; border-radius: 6px; background: #2a5bd7; color: #fff; cursor: pointer; }
+    body.dark { background: #121212; color: #eee; }
+    body.dark .card { background: #1e1e1e; }
+    body.dark h1, body.dark a { color: #8ab4f8; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <button id="toggle" type="button">Dark Mode</button>
+    <h1>About Me</h1>
+    <img src="https://api.dicebear.com/9.x/initials/svg?seed=AA" alt="Profile picture" />
+    <p>Hi! My name is Abdulmonem Ayed Alshmmari. I am a computer science student who enjoys learning about web development and cybersecurity.</p>
+
+    <h2>My Hobbies</h2>
+    <ul>
+      <li>Programming</li>
+      <li>Playing football</li>
+      <li>Reading</li>
+      <li>Gaming</li>
+    </ul>
+
+    <h2>Favorite Websites</h2>
+    <ul>
+      <li><a href="https://www.w3schools.com">W3Schools</a></li>
+      <li><a href="https://github.com">GitHub</a></li>
+      <li><a href="https://www.youtube.com">YouTube</a></li>
+    </ul>
+
+    <p><a href="/api/index.php">PHP Student Grade Program</a></p>
+  </div>
+
+  <script type="text/javascript">
+  //<![CDATA[
+    var btn = document.getElementById("toggle");
+    btn.onclick = function () {
+      document.body.classList.toggle("dark");
+      btn.innerHTML = document.body.classList.contains("dark") ? "Day Mode" : "Dark Mode";
+    };
+  //]]>
+  </script>
+</body>
+</html>
